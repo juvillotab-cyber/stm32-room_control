@@ -1,0 +1,26 @@
+# ninja log v5
+21	278	7821659858977935	CMakeFiles/room_metal.dir/Src/rcc.c.obj	b64d2cb914d4821a
+38	289	7821659859123240	CMakeFiles/room_metal.dir/Src/uart.c.obj	fe7145307163cb48
+169	438	7821814249549378	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+30	284	7821659858738043	CMakeFiles/room_metal.dir/Src/systick.c.obj	26d96c31d6dc3929
+52	285	7821659859191513	CMakeFiles/room_metal.dir/Src/tim.c.obj	a5e02cb9d1bc9fd2
+13	298	7821659859314142	CMakeFiles/room_metal.dir/Src/gpio.c.obj	144065aa7edb3385
+46	309	7821659859455758	CMakeFiles/room_metal.dir/Src/nvic.c.obj	c8a21e5a20c6c23b
+25	128	7821833432355642	CMakeFiles/room_metal.dir/Src/main.c.obj	51bf3e272e4ebe45
+70	326	7821659859666757	CMakeFiles/room_metal.dir/Src/sysmem.c.obj	6363dd7f51fc5604
+65	374	7821659860167316	CMakeFiles/room_metal.dir/Src/syscall.c.obj	8248484d7961ed9e
+279	389	7821659860293119	CMakeFiles/room_metal.dir/Startup/startup_stm32l476rgtx.s.obj	21c348fc8ded0280
+129	321	7821833433353958	room_metal.elf	c4bfc59b34c77633
+7	801	7821977346514729	CMakeFiles/room_metal.dir/Src/main.c.obj	51bf3e272e4ebe45
+801	1443	7821977350652097	room_metal.elf	c4bfc59b34c77633
+36	189	7821978889228031	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+190	728	7821978892160680	room_metal.elf	c4bfc59b34c77633
+34	160	7821980692198493	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+160	396	7821980693556604	room_metal.elf	c4bfc59b34c77633
+29	170	7822017781262653	CMakeFiles/room_metal.dir/Src/main.c.obj	51bf3e272e4ebe45
+36	174	7822017781262653	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+174	810	7822017784759189	room_metal.elf	c4bfc59b34c77633
+38	147	7822018869182368	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+147	364	7822018870348260	room_metal.elf	c4bfc59b34c77633
+44	182	7822019488730564	CMakeFiles/room_metal.dir/Src/room_control.c.obj	5276fbe86bfdf661
+183	405	7822019489856136	room_metal.elf	c4bfc59b34c77633
